@@ -87,3 +87,9 @@ with the post-processing script turned on and once with it off. The same squares
     python3 tests/test_preload.py
 
 See CLAUDE.md for how it works, what's been verified, and open questions.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The files in `reference/stock_gcode/` and
+`tools/template_project_settings.config` are copied from Bambu Studio and remain under
+Bambu Studio's own license (AGPL-3.0).
